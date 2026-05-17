@@ -1,0 +1,27 @@
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+
+# Google AI
+google-genai>=1.0.0
+
+# Databases
+asyncpg>=0.29.0          # PostgreSQL async driver
+neo4j>=5.20.0            # Neo4j async driver
+
+# Alerts
+google-api-python-client>=2.120.0   # Gmail API
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0         # one-time OAuth2 setup flow
+twilio>=9.0.0
+
+# Queues (SLA monitoring)
+celery>=5.4.0
+redis>=5.0.0
+
+# OCR (document agent)
+google-cloud-documentai>=2.24.0
+
+# Analytics (BigQuery + Looker Studio data source)
+google-cloud-bigquery>=3.20.0
